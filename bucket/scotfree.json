@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Retirement planner for the terminal and a window",
     "homepage": "https://github.com/SlightlyFunnyDeal/scotfree",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SlightlyFunnyDeal/scotfree/releases/download/v1.0.0/scotfree-x86_64-pc-windows-msvc.zip",
-            "hash": "75f6e8b142269bd2981d6f0285cd7021a11207cc8da0eca2319f1325dfd66272"
+            "url": "https://github.com/SlightlyFunnyDeal/scotfree/releases/download/v1.1.0/scotfree-x86_64-pc-windows-msvc.zip",
+            "hash": "c94986590b8188664345f253f1b87509d70f130652c653f4a36bd73c178d946a"
         }
     },
     "bin": [
